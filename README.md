@@ -9,6 +9,7 @@ A imersão teve como foco a introdução à análise de dados com **Python**, ut
 Durante a imersão, foram utilizadas:
 - **Python 3**
 - **Pandas** - Manipulação e Análise de dados
+- **NumPy** - operações matemáticas e vetorizadas
 - **Matplotlib** e **Seaborn** - Visualização de dados
 -  **Plotly** - Gráficos interativos
 - **Streamlit** - Criação de aplicações web interativas
